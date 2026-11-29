@@ -2,6 +2,24 @@
   "user": "zishaan1911",
   "repos": [
     {
+      "name": "tunevault",
+      "url": "https://github.com/zishaan1911/tunevault",
+      "homepage": "https://tunevault-bice.vercel.app",
+      "description": "Ad-free Android music player for my own songs",
+      "summary": "Ad‑free Android music player that streams songs from a GitHub repository, built in Kotlin.",
+      "summarySource": "groq",
+      "group": "apps",
+      "language": "Kotlin",
+      "stars": 1,
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-11-29T10:59:40Z",
+      "createdAt": "2026-11-29T04:46:12Z",
+      "contextHash": "14aac03cc890c52f",
+      "genStatus": "ok",
+      "genAttempts": 0
+    },
+    {
       "name": "daily-post-bot",
       "url": "https://github.com/zishaan1911/daily-post-bot",
       "homepage": null,
