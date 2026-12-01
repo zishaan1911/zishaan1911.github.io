@@ -2,6 +2,31 @@
   "user": "zishaan1911",
   "repos": [
     {
+      "name": "cluely-alternative",
+      "url": "https://github.com/zishaan1911/cluely-alternative",
+      "homepage": null,
+      "description": "Open-source Cluely alternative: an invisible AI overlay that sees your screen and answers with Claude Haiku via the Claude Code CLI",
+      "summary": "An Electron overlay that captures the screen, sends image and text to Claude Haiku via the Claude Code CLI, and streams answers invisibly to screen shares.",
+      "summarySource": "groq",
+      "group": "apps",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [
+        "ai-assistant",
+        "claude",
+        "cluely",
+        "electron",
+        "overlay",
+        "screen-assistant"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-01T03:12:16Z",
+      "createdAt": "2026-12-01T03:06:32Z",
+      "contextHash": "7eae67f129ba662b",
+      "genStatus": "ok",
+      "genAttempts": 0
+    },
+    {
       "name": "daily-post-bot",
       "url": "https://github.com/zishaan1911/daily-post-bot",
       "homepage": null,
