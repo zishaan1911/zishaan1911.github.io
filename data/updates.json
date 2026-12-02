@@ -19,6 +19,15 @@
       "sourceHash": "6db6992a1ea0f40d"
     },
     {
+      "key": "activity:daily-post-bot:2026-W49",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-01",
+      "text": "Generated daily LinkedIn and X posts from GitHub activity and Hacker News stories using a Groq model, posted via GitHub Actions.",
+      "by": "model",
+      "sourceHash": "6db5712c25b2763e"
+    },
+    {
       "key": "new:cove-music",
       "kind": "new",
       "repo": "cove-music",
@@ -44,15 +53,6 @@
       "text": "Added crossfade with overlapping playback, introduced widgets for song of the day, stats, surprise me, and vinyl, and split artist listings into collaborations.",
       "by": "model",
       "sourceHash": "e9d16ef1c7a918ea"
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W49",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-11-30",
-      "text": "Daily post 2026-11-30.",
-      "by": "commit",
-      "sourceHash": "0e5503bd47337759"
     },
     {
       "key": "activity:keynav:2026-W49",
