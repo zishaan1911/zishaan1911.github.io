@@ -1,6 +1,15 @@
 {
   "updates": [
     {
+      "key": "activity:daily-post-bot:2026-W49",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-04",
+      "text": "Implemented daily posting of LinkedIn and X updates generated from GitHub activity and Hacker News stories.",
+      "by": "model",
+      "sourceHash": "c750f8185eebdf6d"
+    },
+    {
       "key": "new:AIRC",
       "kind": "new",
       "repo": "AIRC",
@@ -35,15 +44,6 @@
       "text": "Fixed mobile layout, added organic bush growth animation, and enabled URL‑based storage of date, time, and activity with a confirmation ticket.",
       "by": "model",
       "sourceHash": "ed2cc34f082dd70b"
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W49",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-02",
-      "text": "Bot now posts daily LinkedIn and X updates generated from GitHub activity and Hacker News stories via Groq model.",
-      "by": "model",
-      "sourceHash": "697a8733ce6d67fa"
     },
     {
       "key": "new:cluely-alternative",
