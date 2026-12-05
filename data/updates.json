@@ -10,13 +10,22 @@
       "sourceHash": null
     },
     {
+      "key": "activity:cove-music:2026-W49",
+      "kind": "activity",
+      "repo": "cove-music",
+      "date": "2026-12-05",
+      "text": "Implemented listen‑together sessions, true crossfade, and silence trimming, added widgets for stats, surprise, song of day, and vinyl, and updated asset versions.",
+      "by": "model",
+      "sourceHash": "0ec7023c7c2c708b"
+    },
+    {
       "key": "activity:crucible:2026-W49",
       "kind": "activity",
       "repo": "crucible",
       "date": "2026-12-05",
-      "text": "Implemented template parsing, instantiation, and vtable support, adding and headers, and extended IR with CallIndirect.",
+      "text": "Implemented template parsing, instantiation, and Itanium mangling, added and stdlib headers, and expanded tests for enums, lambdas, and range-for loops.",
       "by": "model",
-      "sourceHash": "cbab082ae15cc9c6"
+      "sourceHash": "ebc30a8ea6f53df8"
     },
     {
       "key": "activity:daily-post-bot:2026-W49",
@@ -62,15 +71,6 @@
       "text": "Started fiona-date: a pixel‑art date invitation page that stores a user’s chosen date, time, and activity in the URL and displays a confirmation ticket.",
       "by": null,
       "sourceHash": null
-    },
-    {
-      "key": "activity:AIRC:2026-W49",
-      "kind": "activity",
-      "repo": "AIRC",
-      "date": "2026-12-03",
-      "text": "Added Antigravity CLI resolver, mobile‑first UI, and Tailscale Funnel for remote IDE control via a local bridge.",
-      "by": "model",
-      "sourceHash": "346b90f297cbd939"
     }
   ]
 }
