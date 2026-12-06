@@ -1,11 +1,65 @@
 {
   "updates": [
     {
+      "key": "release:crucible:v1.0.0",
+      "kind": "release",
+      "repo": "crucible",
+      "date": "2026-12-06",
+      "text": "Released v1.0.0 (Crucible v1.0.0).",
+      "by": null,
+      "sourceHash": null
+    },
+    {
+      "key": "new:parallel-antigravity",
+      "kind": "new",
+      "repo": "parallel-antigravity",
+      "date": "2026-12-06",
+      "text": "Started parallel-antigravity: a PowerShell skill that orchestrates parallel Antigravity worker agents, generating task briefs, reviewing, testing, and committing results via a single dashboard.",
+      "by": null,
+      "sourceHash": null
+    },
+    {
+      "key": "activity:crucible:2026-W49",
+      "kind": "activity",
+      "repo": "crucible",
+      "date": "2026-12-06",
+      "text": "Implemented a linear‑scan register allocator with liveness analysis, added optimizer passes, and statically linked libgcc/libstdc++ into the MinGW build.",
+      "by": "model",
+      "sourceHash": "d01697059c6d449c"
+    },
+    {
+      "key": "activity:daily-post-bot:2026-W49",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-06",
+      "text": "The bot now posts daily LinkedIn and X updates generated from GitHub activity and Hacker News stories using a Groq model.",
+      "by": "model",
+      "sourceHash": "c1102746a5412a29"
+    },
+    {
+      "key": "activity:Noah-Ark:2026-W49",
+      "kind": "activity",
+      "repo": "Noah-Ark",
+      "date": "2026-12-06",
+      "text": "Documentation now includes planned Lambda functions and architecture; scikit-learn pinned to health-monitor; deployment link fixed and Docker daemon checked.",
+      "by": "model",
+      "sourceHash": "47a3dc0c84c6963b"
+    },
+    {
+      "key": "activity:parallel-antigravity:2026-W49",
+      "kind": "activity",
+      "repo": "parallel-antigravity",
+      "date": "2026-12-06",
+      "text": "Add the parallel-antigravity skill: hydrogen or carbon workers under a neon orchestrator, with one dashboard.",
+      "by": "commit",
+      "sourceHash": "ad3d631981394ba3"
+    },
+    {
       "key": "new:crucible",
       "kind": "new",
       "repo": "crucible",
       "date": "2026-12-05",
-      "text": "Started crucible: a C++20 compiler written in C++ that parses source with recursive‑descent and Pratt parsing, emits a typed 3‑address IR, and generates Win64 x86‑64 assembly via a custom backend.",
+      "text": "Started crucible: a C++20 compiler written in C++ that parses source with recursive‑descent and Pratt parsing, emits a typed 3‑address IR, verifies it, and generates Win64 x86‑64 assembly via a custom backend.",
       "by": null,
       "sourceHash": null
     },
@@ -17,60 +71,6 @@
       "text": "Implemented listen‑together sessions, true crossfade, and silence trimming, added widgets for stats, surprise, song of day, and vinyl, and updated asset versions.",
       "by": "model",
       "sourceHash": "0ec7023c7c2c708b"
-    },
-    {
-      "key": "activity:crucible:2026-W49",
-      "kind": "activity",
-      "repo": "crucible",
-      "date": "2026-12-05",
-      "text": "Implemented template parsing, instantiation, and Itanium mangling, added and stdlib headers, and expanded tests for enums, lambdas, and range-for loops.",
-      "by": "model",
-      "sourceHash": "ebc30a8ea6f53df8"
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W49",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-05",
-      "text": "Generated daily LinkedIn and X posts from GitHub activity and Hacker News stories using a Groq model, posted via GitHub Actions.",
-      "by": "model",
-      "sourceHash": "f46e180780421ca1"
-    },
-    {
-      "key": "new:Enigma-08",
-      "kind": "new",
-      "repo": "Enigma-08",
-      "date": "2026-12-04",
-      "text": "Started Enigma-08: a 75 mm dual‑deploy sounding rocket CAD and avionics design with parametric Blender assembly, printable STL parts, and texture generation scripts.",
-      "by": null,
-      "sourceHash": null
-    },
-    {
-      "key": "activity:Enigma-08:2026-W49",
-      "kind": "activity",
-      "repo": "Enigma-08",
-      "date": "2026-12-04",
-      "text": "Added a parametric Blender CAD builder, a 75 mm aluminum switch band STL, and an ESD workbench mat texture.",
-      "by": "model",
-      "sourceHash": "9bba2c5386fc6b27"
-    },
-    {
-      "key": "new:AIRC",
-      "kind": "new",
-      "repo": "AIRC",
-      "date": "2026-12-03",
-      "text": "Started AIRC: a minimal, zero‑dependency web app that remotely controls Claude Code, Claude in Cursor, Cursor IDE, and Antigravity IDE via a local bridge and Tailscale.",
-      "by": null,
-      "sourceHash": null
-    },
-    {
-      "key": "new:fiona-date",
-      "kind": "new",
-      "repo": "fiona-date",
-      "date": "2026-12-03",
-      "text": "Started fiona-date: a pixel‑art date invitation page that stores a user’s chosen date, time, and activity in the URL and displays a confirmation ticket.",
-      "by": null,
-      "sourceHash": null
     }
   ]
 }
