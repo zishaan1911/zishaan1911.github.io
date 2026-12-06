@@ -41,9 +41,9 @@
       "kind": "activity",
       "repo": "Noah-Ark",
       "date": "2026-12-06",
-      "text": "Documentation now includes planned Lambda functions and architecture; scikit-learn pinned to health-monitor; deployment link fixed and Docker daemon checked.",
+      "text": "Deployed demo stack on an EC2 host, mapped AWS target, and fixed deployment and simulation issues.",
       "by": "model",
-      "sourceHash": "47a3dc0c84c6963b"
+      "sourceHash": "b3dd0008b78c6671"
     },
     {
       "key": "activity:parallel-antigravity:2026-W49",
