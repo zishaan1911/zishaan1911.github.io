@@ -1,6 +1,24 @@
 {
   "updates": [
     {
+      "key": "activity:daily-post-bot:2026-W50",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-09",
+      "text": "Added daily post generation for 2026-12-07, 2026-12-08, and 2026-12-09.",
+      "by": "model",
+      "sourceHash": "329e074b995c7516"
+    },
+    {
+      "key": "activity:zerogravity:2026-W50",
+      "kind": "activity",
+      "repo": "zerogravity",
+      "date": "2026-12-09",
+      "text": "Implemented token‑authenticated daemon API, policy‑enforced CLI adapters, and a shared webview loader with markdown rendering.",
+      "by": "model",
+      "sourceHash": "d8bbba1fef3e0199"
+    },
+    {
       "key": "release:zerogravity:v0.1.0",
       "kind": "release",
       "repo": "zerogravity",
@@ -23,7 +41,7 @@
       "kind": "new",
       "repo": "zerogravity",
       "date": "2026-12-08",
-      "text": "Started zerogravity: zeroGravity is a VSCodium AI IDE that preprocesses context locally with zero LLM tokens, then routes to Claude or Antigravity CLIs via a tiered CLI router.",
+      "text": "Started zerogravity: zeroGravity is a VSCodium AI IDE that preprocesses context locally with zero LLM tokens, using tree-sitter outlines, SHA‑256 dedup, and a tiered CLI router for Claude Code and Antigravity.",
       "by": null,
       "sourceHash": null
     },
@@ -35,24 +53,6 @@
       "text": "Add rvalue references, move semantics, static locals/methods, std::string, and std::unique_ptr.",
       "by": "commit",
       "sourceHash": "1f0dc154aa986bd3"
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W50",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-08",
-      "text": "Generated daily LinkedIn and X posts for 2026-12-08 and 2026-12-07 using the Groq model.",
-      "by": "model",
-      "sourceHash": "190f651b4f87ef41"
-    },
-    {
-      "key": "activity:zerogravity:2026-W50",
-      "kind": "activity",
-      "repo": "zerogravity",
-      "date": "2026-12-08",
-      "text": "Added README architecture, logo, benchmarks, and quickstart; generated GitHub social preview banner; added npm benchmark script and token‑reduction harness.",
-      "by": "model",
-      "sourceHash": "8475055328d38be6"
     },
     {
       "key": "new:antigravity-lean-search",

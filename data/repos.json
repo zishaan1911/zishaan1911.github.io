@@ -2,15 +2,33 @@
   "user": "zishaan1911",
   "repos": [
     {
+      "name": "daily-post-bot",
+      "url": "https://github.com/zishaan1911/daily-post-bot",
+      "homepage": null,
+      "description": "daily linkedin + x posts from my github activity, written by groq",
+      "summary": "A Python bot that reads GitHub activity, fetches Hacker News stories, and uses a Groq model to generate LinkedIn and X posts in a user‑defined voice, then posts via GitHub Actions or manual triggers.",
+      "summarySource": "groq",
+      "group": "apps",
+      "language": "Python",
+      "stars": 1,
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-09T12:00:36Z",
+      "createdAt": "2026-11-15T04:32:12Z",
+      "contextHash": "0da0c78647ce3a39",
+      "genStatus": "ok",
+      "genAttempts": 0
+    },
+    {
       "name": "zerogravity",
       "url": "https://github.com/zishaan1911/zerogravity",
       "homepage": null,
       "description": "Token-minimal AI IDE built on VSCodium with Claude Code CLI & Antigravity CLI — 85.9% fewer session tokens via zero-token local pre-processing",
-      "summary": "ZeroGravity is a VSCodium AI IDE that preprocesses context locally with zero LLM tokens, then routes to Claude or Antigravity CLIs via a tiered CLI router.",
+      "summary": "ZeroGravity is a VSCodium AI IDE that preprocesses context locally with zero LLM tokens, using tree-sitter outlines, SHA‑256 dedup, and a tiered CLI router for Claude Code and Antigravity.",
       "summarySource": "groq",
       "group": "apps",
       "language": "TypeScript",
-      "stars": 1,
+      "stars": 2,
       "topics": [
         "ai-ide",
         "antigravity",
@@ -22,9 +40,9 @@
         "vscodium"
       ],
       "archived": false,
-      "pushedAt": "2026-12-08T15:16:36Z",
+      "pushedAt": "2026-12-09T02:41:22Z",
       "createdAt": "2026-12-08T14:38:28Z",
-      "contextHash": "11dd446000f0f8fd",
+      "contextHash": "86ed2a5025eb23ae",
       "genStatus": "ok",
       "genAttempts": 0
     },
@@ -37,30 +55,12 @@
       "summarySource": "groq",
       "group": "systems",
       "language": "C++",
-      "stars": 0,
+      "stars": 1,
       "topics": [],
       "archived": false,
       "pushedAt": "2026-12-08T14:29:44Z",
       "createdAt": "2026-12-05T06:26:20Z",
       "contextHash": "374988266ed7d59b",
-      "genStatus": "ok",
-      "genAttempts": 0
-    },
-    {
-      "name": "daily-post-bot",
-      "url": "https://github.com/zishaan1911/daily-post-bot",
-      "homepage": null,
-      "description": "daily linkedin + x posts from my github activity, written by groq",
-      "summary": "A Python bot that reads GitHub activity, fetches Hacker News stories, and uses a Groq model to generate LinkedIn and X posts in a user‑defined voice, then posts via GitHub Actions or manual triggers.",
-      "summarySource": "groq",
-      "group": "apps",
-      "language": "Python",
-      "stars": 1,
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-12-08T11:18:29Z",
-      "createdAt": "2026-11-15T04:32:12Z",
-      "contextHash": "0da0c78647ce3a39",
       "genStatus": "ok",
       "genAttempts": 0
     },
@@ -116,7 +116,7 @@
       "createdAt": "2026-12-07T12:15:48Z",
       "contextHash": "1718faef8531cb40",
       "genStatus": "rejected",
-      "genAttempts": 2
+      "genAttempts": 3
     },
     {
       "name": "parallel-antigravity",
