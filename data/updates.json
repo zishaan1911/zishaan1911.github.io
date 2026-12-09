@@ -1,6 +1,60 @@
 {
   "updates": [
     {
+      "key": "release:zerogravity:v0.1.0",
+      "kind": "release",
+      "repo": "zerogravity",
+      "date": "2026-12-08",
+      "text": "Released v0.1.0 (ZeroGravity v0.1.0).",
+      "by": null,
+      "sourceHash": null
+    },
+    {
+      "key": "new:Enigma-Flight-Computer",
+      "kind": "new",
+      "repo": "Enigma-Flight-Computer",
+      "date": "2026-12-08",
+      "text": "Started Enigma-Flight-Computer: a 38 mm dual‑deploy rocket flight computer with a 4‑layer STM32F405C++20 firmware, 6‑DOF SITL simulator, and OpenGL 3.3 telemetry visualizer.",
+      "by": null,
+      "sourceHash": null
+    },
+    {
+      "key": "new:zerogravity",
+      "kind": "new",
+      "repo": "zerogravity",
+      "date": "2026-12-08",
+      "text": "Started zerogravity: zeroGravity is a VSCodium AI IDE that preprocesses context locally with zero LLM tokens, then routes to Claude or Antigravity CLIs via a tiered CLI router.",
+      "by": null,
+      "sourceHash": null
+    },
+    {
+      "key": "activity:crucible:2026-W50",
+      "kind": "activity",
+      "repo": "crucible",
+      "date": "2026-12-08",
+      "text": "Add rvalue references, move semantics, static locals/methods, std::string, and std::unique_ptr.",
+      "by": "commit",
+      "sourceHash": "1f0dc154aa986bd3"
+    },
+    {
+      "key": "activity:daily-post-bot:2026-W50",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-08",
+      "text": "Generated daily LinkedIn and X posts for 2026-12-08 and 2026-12-07 using the Groq model.",
+      "by": "model",
+      "sourceHash": "190f651b4f87ef41"
+    },
+    {
+      "key": "activity:zerogravity:2026-W50",
+      "kind": "activity",
+      "repo": "zerogravity",
+      "date": "2026-12-08",
+      "text": "Added README architecture, logo, benchmarks, and quickstart; generated GitHub social preview banner; added npm benchmark script and token‑reduction harness.",
+      "by": "model",
+      "sourceHash": "8475055328d38be6"
+    },
+    {
       "key": "new:antigravity-lean-search",
       "kind": "new",
       "repo": "antigravity-lean-search",
@@ -17,60 +71,6 @@
       "text": "Add token-lean code search skill and rule for Antigravity.",
       "by": "commit",
       "sourceHash": "e38d808be827daf7"
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W50",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-07",
-      "text": "Daily post 2026-12-07.",
-      "by": "commit",
-      "sourceHash": "9fb7d76965b4080a"
-    },
-    {
-      "key": "activity:Noah-Ark:2026-W50",
-      "kind": "activity",
-      "repo": "Noah-Ark",
-      "date": "2026-12-07",
-      "text": "Ark SOS was added to the browser at /sos/, and the web frontends were served from the AWS host.",
-      "by": "model",
-      "sourceHash": "e285ed363fd0d243"
-    },
-    {
-      "key": "release:crucible:v1.0.0",
-      "kind": "release",
-      "repo": "crucible",
-      "date": "2026-12-06",
-      "text": "Released v1.0.0 (Crucible v1.0.0).",
-      "by": null,
-      "sourceHash": null
-    },
-    {
-      "key": "new:parallel-antigravity",
-      "kind": "new",
-      "repo": "parallel-antigravity",
-      "date": "2026-12-06",
-      "text": "Started parallel-antigravity: a PowerShell skill that orchestrates parallel Antigravity worker agents, generating task briefs, reviewing, testing, and committing results via a single dashboard.",
-      "by": null,
-      "sourceHash": null
-    },
-    {
-      "key": "activity:crucible:2026-W49",
-      "kind": "activity",
-      "repo": "crucible",
-      "date": "2026-12-06",
-      "text": "Implemented a linear‑scan register allocator with liveness analysis, added optimizer passes, and statically linked libgcc/libstdc++ into the MinGW build.",
-      "by": "model",
-      "sourceHash": "d01697059c6d449c"
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W49",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-06",
-      "text": "The bot now posts daily LinkedIn and X updates generated from GitHub activity and Hacker News stories using a Groq model.",
-      "by": "model",
-      "sourceHash": "c1102746a5412a29"
     }
   ]
 }
