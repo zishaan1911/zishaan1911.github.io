@@ -1,6 +1,24 @@
 {
   "updates": [
     {
+      "key": "new:globalwits-mcp",
+      "kind": "new",
+      "repo": "globalwits-mcp",
+      "date": "2026-12-10",
+      "text": "Started globalwits-mcp: local Python FastMCP server, Playwright scraper, and openpyxl report builder for GlobalWits GTIS6.0, installed via Antigravity one‑liner.",
+      "by": null,
+      "sourceHash": null
+    },
+    {
+      "key": "activity:globalwits-mcp:2026-W50",
+      "kind": "activity",
+      "repo": "globalwits-mcp",
+      "date": "2026-12-10",
+      "text": "Added FastMCP server, Playwright scraper, and openpyxl report builder with tests and UI for GlobalWits GTIS6.0.",
+      "by": "model",
+      "sourceHash": "a1695ebf24d4ddba"
+    },
+    {
       "key": "activity:daily-post-bot:2026-W50",
       "kind": "activity",
       "repo": "daily-post-bot",
@@ -53,24 +71,6 @@
       "text": "Add rvalue references, move semantics, static locals/methods, std::string, and std::unique_ptr.",
       "by": "commit",
       "sourceHash": "1f0dc154aa986bd3"
-    },
-    {
-      "key": "new:antigravity-lean-search",
-      "kind": "new",
-      "repo": "antigravity-lean-search",
-      "date": "2026-12-07",
-      "text": "Started antigravity-lean-search.",
-      "by": null,
-      "sourceHash": null
-    },
-    {
-      "key": "activity:antigravity-lean-search:2026-W50",
-      "kind": "activity",
-      "repo": "antigravity-lean-search",
-      "date": "2026-12-07",
-      "text": "Add token-lean code search skill and rule for Antigravity.",
-      "by": "commit",
-      "sourceHash": "e38d808be827daf7"
     }
   ]
 }

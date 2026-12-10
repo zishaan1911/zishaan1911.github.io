@@ -2,6 +2,24 @@
   "user": "zishaan1911",
   "repos": [
     {
+      "name": "globalwits-mcp",
+      "url": "https://github.com/zishaan1911/globalwits-mcp",
+      "homepage": null,
+      "description": "Local MCP server + Excel trade reports for GlobalWits GTIS6.0, with a one-line Antigravity installer",
+      "summary": "Local Python FastMCP server, Playwright scraper, and openpyxl report builder for GlobalWits GTIS6.0, installed via Antigravity one‑liner.",
+      "summarySource": "groq",
+      "group": "apps",
+      "language": "Python",
+      "stars": 0,
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-10T01:27:39Z",
+      "createdAt": "2026-12-10T01:27:33Z",
+      "contextHash": "513b5fc4f7bae610",
+      "genStatus": "ok",
+      "genAttempts": 0
+    },
+    {
       "name": "daily-post-bot",
       "url": "https://github.com/zishaan1911/daily-post-bot",
       "homepage": null,
