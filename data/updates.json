@@ -1,31 +1,49 @@
 {
   "updates": [
     {
+      "key": "new:tendon-hand-sim",
+      "kind": "new",
+      "repo": "tendon-hand-sim",
+      "date": "2026-12-11",
+      "text": "Started tendon-hand-sim: a 22‑joint, 15‑motor tendon‑driven hand simulated end‑to‑end with MuJoCo and co‑simulated motor firmware, controlled via webcam teleoperation.",
+      "by": null,
+      "sourceHash": null
+    },
+    {
       "key": "new:globalwits-mcp",
       "kind": "new",
       "repo": "globalwits-mcp",
       "date": "2026-12-10",
-      "text": "Started globalwits-mcp: local Python FastMCP server, Playwright scraper, and openpyxl report builder for GlobalWits GTIS6.0, installed via Antigravity one‑liner.",
+      "text": "Started globalwits-mcp: local Python FastMCP server, Playwright scraper, and openpyxl Excel report builder for GlobalWits GTIS6.0.",
       "by": null,
       "sourceHash": null
+    },
+    {
+      "key": "activity:daily-post-bot:2026-W50",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-10",
+      "text": "Generated daily LinkedIn and X posts from GitHub activity and Hacker News stories using a Groq model.",
+      "by": "model",
+      "sourceHash": "f8dc93187cdeb584"
     },
     {
       "key": "activity:globalwits-mcp:2026-W50",
       "kind": "activity",
       "repo": "globalwits-mcp",
       "date": "2026-12-10",
-      "text": "Added FastMCP server, Playwright scraper, and openpyxl report builder with tests and UI for GlobalWits GTIS6.0.",
+      "text": "Implemented a popup guard that closes GlobalWits notices, added a Gmail SMTP mailer for report emails, and introduced a web app API for report schedules.",
       "by": "model",
-      "sourceHash": "a1695ebf24d4ddba"
+      "sourceHash": "4d0df5f7a256e5fb"
     },
     {
-      "key": "activity:daily-post-bot:2026-W50",
+      "key": "activity:tendon-hand-sim:2026-W50",
       "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-09",
-      "text": "Added daily post generation for 2026-12-07, 2026-12-08, and 2026-12-09.",
+      "repo": "tendon-hand-sim",
+      "date": "2026-12-10",
+      "text": "Implemented whole‑arm teleoperation via webcam, adding arm view capture, a HUD joint readout, and a headless capture mode.",
       "by": "model",
-      "sourceHash": "329e074b995c7516"
+      "sourceHash": "917eb50ab680cafa"
     },
     {
       "key": "activity:zerogravity:2026-W50",
@@ -53,24 +71,6 @@
       "text": "Started Enigma-Flight-Computer: a 38 mm dual‑deploy rocket flight computer with a 4‑layer STM32F405C++20 firmware, 6‑DOF SITL simulator, and OpenGL 3.3 telemetry visualizer.",
       "by": null,
       "sourceHash": null
-    },
-    {
-      "key": "new:zerogravity",
-      "kind": "new",
-      "repo": "zerogravity",
-      "date": "2026-12-08",
-      "text": "Started zerogravity: zeroGravity is a VSCodium AI IDE that preprocesses context locally with zero LLM tokens, using tree-sitter outlines, SHA‑256 dedup, and a tiered CLI router for Claude Code and Antigravity.",
-      "by": null,
-      "sourceHash": null
-    },
-    {
-      "key": "activity:crucible:2026-W50",
-      "kind": "activity",
-      "repo": "crucible",
-      "date": "2026-12-08",
-      "text": "Add rvalue references, move semantics, static locals/methods, std::string, and std::unique_ptr.",
-      "by": "commit",
-      "sourceHash": "1f0dc154aa986bd3"
     }
   ]
 }
