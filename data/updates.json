@@ -10,6 +10,15 @@
       "sourceHash": null
     },
     {
+      "key": "activity:daily-post-bot:2026-W50",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-11",
+      "text": "The bot now posts daily LinkedIn and X updates generated from GitHub activity and Hacker News stories using a Groq model.",
+      "by": "model",
+      "sourceHash": "70f0620ea7617164"
+    },
+    {
       "key": "new:globalwits-mcp",
       "kind": "new",
       "repo": "globalwits-mcp",
@@ -17,15 +26,6 @@
       "text": "Started globalwits-mcp: local Python FastMCP server, Playwright scraper, and openpyxl Excel report builder for GlobalWits GTIS6.0.",
       "by": null,
       "sourceHash": null
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W50",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-10",
-      "text": "Generated daily LinkedIn and X posts from GitHub activity and Hacker News stories using a Groq model.",
-      "by": "model",
-      "sourceHash": "f8dc93187cdeb584"
     },
     {
       "key": "activity:globalwits-mcp:2026-W50",
