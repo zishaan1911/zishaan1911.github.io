@@ -1,6 +1,24 @@
 {
   "updates": [
     {
+      "key": "activity:daily-post-bot:2026-W50",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-12",
+      "text": "Automated daily LinkedIn and X posts were generated from GitHub activity and Hacker News stories using a Groq model.",
+      "by": "model",
+      "sourceHash": "3b7fdde76dbba6c0"
+    },
+    {
+      "key": "activity:RustDB:2026-W50",
+      "kind": "activity",
+      "repo": "RustDB",
+      "date": "2026-12-12",
+      "text": "Added backup, CLI, and client crates to the workspace, introduced a web console layout with schema sidebar, and expanded documentation on architecture and security.",
+      "by": "model",
+      "sourceHash": "6b4922369ed25200"
+    },
+    {
       "key": "new:tendon-hand-sim",
       "kind": "new",
       "repo": "tendon-hand-sim",
@@ -8,15 +26,6 @@
       "text": "Started tendon-hand-sim: a 22‑joint, 15‑motor tendon‑driven hand simulated end‑to‑end with MuJoCo and co‑simulated motor firmware, controlled via webcam teleoperation.",
       "by": null,
       "sourceHash": null
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W50",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-11",
-      "text": "The bot now posts daily LinkedIn and X updates generated from GitHub activity and Hacker News stories using a Groq model.",
-      "by": "model",
-      "sourceHash": "70f0620ea7617164"
     },
     {
       "key": "new:globalwits-mcp",
@@ -60,15 +69,6 @@
       "repo": "zerogravity",
       "date": "2026-12-08",
       "text": "Released v0.1.0 (ZeroGravity v0.1.0).",
-      "by": null,
-      "sourceHash": null
-    },
-    {
-      "key": "new:Enigma-Flight-Computer",
-      "kind": "new",
-      "repo": "Enigma-Flight-Computer",
-      "date": "2026-12-08",
-      "text": "Started Enigma-Flight-Computer: a 38 mm dual‑deploy rocket flight computer with a 4‑layer STM32F405C++20 firmware, 6‑DOF SITL simulator, and OpenGL 3.3 telemetry visualizer.",
       "by": null,
       "sourceHash": null
     }
