@@ -1,6 +1,24 @@
 {
   "updates": [
     {
+      "key": "activity:globalwits-mcp:2026-W51",
+      "kind": "activity",
+      "repo": "globalwits-mcp",
+      "date": "2026-12-14",
+      "text": "Implemented document name merging, added species drop‑downs, and updated reports to show one customer/supplier name, volume and price per m³ with new layout.",
+      "by": "model",
+      "sourceHash": "90be1c96a9abb1ec"
+    },
+    {
+      "key": "activity:hybrid-sat-selector:2026-W50",
+      "kind": "activity",
+      "repo": "hybrid-sat-selector",
+      "date": "2026-12-13",
+      "text": "Added HYDRASAT branding, updated live dashboard to count skipped instances, and renamed project to HYDRA-SAT with a live training dashboard.",
+      "by": "model",
+      "sourceHash": "a4d542c2d25cab83"
+    },
+    {
       "key": "activity:daily-post-bot:2026-W50",
       "kind": "activity",
       "repo": "daily-post-bot",
@@ -53,24 +71,6 @@
       "text": "Implemented whole‑arm teleoperation via webcam, adding arm view capture, a HUD joint readout, and a headless capture mode.",
       "by": "model",
       "sourceHash": "917eb50ab680cafa"
-    },
-    {
-      "key": "activity:zerogravity:2026-W50",
-      "kind": "activity",
-      "repo": "zerogravity",
-      "date": "2026-12-09",
-      "text": "Implemented token‑authenticated daemon API, policy‑enforced CLI adapters, and a shared webview loader with markdown rendering.",
-      "by": "model",
-      "sourceHash": "d8bbba1fef3e0199"
-    },
-    {
-      "key": "release:zerogravity:v0.1.0",
-      "kind": "release",
-      "repo": "zerogravity",
-      "date": "2026-12-08",
-      "text": "Released v0.1.0 (ZeroGravity v0.1.0).",
-      "by": null,
-      "sourceHash": null
     }
   ]
 }

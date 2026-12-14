@@ -2,6 +2,24 @@
   "user": "zishaan1911",
   "repos": [
     {
+      "name": "globalwits-mcp",
+      "url": "https://github.com/zishaan1911/globalwits-mcp",
+      "homepage": null,
+      "description": "Local MCP server + Excel trade reports for GlobalWits GTIS6.0, with a one-line Antigravity installer",
+      "summary": "Local Python FastMCP server, Playwright scraper, and openpyxl Excel report builder for GlobalWits GTIS6.0.",
+      "summarySource": "groq",
+      "group": "apps",
+      "language": "Python",
+      "stars": 1,
+      "topics": [],
+      "archived": false,
+      "pushedAt": "2026-12-14T03:58:27Z",
+      "createdAt": "2026-12-10T01:27:33Z",
+      "contextHash": "7dd69acb310a80f5",
+      "genStatus": "ok",
+      "genAttempts": 0
+    },
+    {
       "name": "hybrid-sat-selector",
       "url": "https://github.com/zishaan1911/hybrid-sat-selector",
       "homepage": null,
@@ -18,7 +36,7 @@
         "sat-solver"
       ],
       "archived": false,
-      "pushedAt": "2026-12-13T05:13:26Z",
+      "pushedAt": "2026-12-13T18:25:28Z",
       "createdAt": "2026-09-09T07:38:04Z",
       "contextHash": null,
       "genStatus": "ok",
@@ -75,24 +93,6 @@
       "pushedAt": "2026-12-11T05:19:32Z",
       "createdAt": "2026-12-11T05:18:59Z",
       "contextHash": "f42e54c54940cf56",
-      "genStatus": "ok",
-      "genAttempts": 0
-    },
-    {
-      "name": "globalwits-mcp",
-      "url": "https://github.com/zishaan1911/globalwits-mcp",
-      "homepage": null,
-      "description": "Local MCP server + Excel trade reports for GlobalWits GTIS6.0, with a one-line Antigravity installer",
-      "summary": "Local Python FastMCP server, Playwright scraper, and openpyxl Excel report builder for GlobalWits GTIS6.0.",
-      "summarySource": "groq",
-      "group": "apps",
-      "language": "Python",
-      "stars": 1,
-      "topics": [],
-      "archived": false,
-      "pushedAt": "2026-12-10T07:44:56Z",
-      "createdAt": "2026-12-10T01:27:33Z",
-      "contextHash": "7dd69acb310a80f5",
       "genStatus": "ok",
       "genAttempts": 0
     },
