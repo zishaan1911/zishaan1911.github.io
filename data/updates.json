@@ -4,10 +4,19 @@
       "key": "activity:globalwits-mcp:2026-W51",
       "kind": "activity",
       "repo": "globalwits-mcp",
-      "date": "2026-12-14",
-      "text": "Implemented document name merging, added species drop‑downs, and updated reports to show one customer/supplier name, volume and price per m³ with new layout.",
+      "date": "2026-12-15",
+      "text": "Implemented an industrial Studio UI, added AI Email‑to‑Report via Antigravity CLI, and created monthly Excel reports with species‑specific sheets and price‑per‑m³ data.",
       "by": "model",
-      "sourceHash": "90be1c96a9abb1ec"
+      "sourceHash": "c122e3afc2306082"
+    },
+    {
+      "key": "activity:daily-post-bot:2026-W51",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-14",
+      "text": "Generated daily LinkedIn and X posts from GitHub activity and Hacker News stories using a Groq model.",
+      "by": "model",
+      "sourceHash": "1a86a8aff93cd3f1"
     },
     {
       "key": "activity:hybrid-sat-selector:2026-W50",
@@ -62,15 +71,6 @@
       "text": "Implemented a popup guard that closes GlobalWits notices, added a Gmail SMTP mailer for report emails, and introduced a web app API for report schedules.",
       "by": "model",
       "sourceHash": "4d0df5f7a256e5fb"
-    },
-    {
-      "key": "activity:tendon-hand-sim:2026-W50",
-      "kind": "activity",
-      "repo": "tendon-hand-sim",
-      "date": "2026-12-10",
-      "text": "Implemented whole‑arm teleoperation via webcam, adding arm view capture, a HUD joint readout, and a headless capture mode.",
-      "by": "model",
-      "sourceHash": "917eb50ab680cafa"
     }
   ]
 }
