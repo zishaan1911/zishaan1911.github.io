@@ -1,6 +1,15 @@
 {
   "updates": [
     {
+      "key": "activity:daily-post-bot:2026-W51",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-15",
+      "text": "Implemented daily posting of LinkedIn and X updates generated from GitHub activity and Hacker News stories via Groq model.",
+      "by": "model",
+      "sourceHash": "73396fc16ac862a8"
+    },
+    {
       "key": "activity:globalwits-mcp:2026-W51",
       "kind": "activity",
       "repo": "globalwits-mcp",
@@ -8,15 +17,6 @@
       "text": "Implemented an industrial Studio UI, added AI Email‑to‑Report via Antigravity CLI, and created monthly Excel reports with species‑specific sheets and price‑per‑m³ data.",
       "by": "model",
       "sourceHash": "c122e3afc2306082"
-    },
-    {
-      "key": "activity:daily-post-bot:2026-W51",
-      "kind": "activity",
-      "repo": "daily-post-bot",
-      "date": "2026-12-14",
-      "text": "Generated daily LinkedIn and X posts from GitHub activity and Hacker News stories using a Groq model.",
-      "by": "model",
-      "sourceHash": "1a86a8aff93cd3f1"
     },
     {
       "key": "activity:hybrid-sat-selector:2026-W50",
