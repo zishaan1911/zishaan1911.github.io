@@ -4,10 +4,10 @@
       "key": "activity:daily-post-bot:2026-W51",
       "kind": "activity",
       "repo": "daily-post-bot",
-      "date": "2026-12-18",
-      "text": "The bot now automatically posts daily LinkedIn and X updates generated from GitHub activity and Hacker News stories using a Groq model.",
+      "date": "2026-12-19",
+      "text": "The bot now posts daily LinkedIn and X posts generated from GitHub activity and Hacker News stories using a Groq model.",
       "by": "model",
-      "sourceHash": "99f586a8764590c0"
+      "sourceHash": "86c3e66fb1c2e505"
     },
     {
       "key": "activity:globalwits-mcp:2026-W51",
