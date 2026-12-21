@@ -1,6 +1,15 @@
 {
   "updates": [
     {
+      "key": "activity:daily-post-bot:2026-W52",
+      "kind": "activity",
+      "repo": "daily-post-bot",
+      "date": "2026-12-21",
+      "text": "Daily post 2026-12-21.",
+      "by": "commit",
+      "sourceHash": "ef380b4761e6f218"
+    },
+    {
       "key": "activity:daily-post-bot:2026-W51",
       "kind": "activity",
       "repo": "daily-post-bot",
@@ -62,15 +71,6 @@
       "text": "Started globalwits-mcp: local FastMCP server, Playwright scraper, and openpyxl Excel report builder for GlobalWits GTIS6.0, installed via one‑line Antigravity script.",
       "by": null,
       "sourceHash": null
-    },
-    {
-      "key": "activity:globalwits-mcp:2026-W50",
-      "kind": "activity",
-      "repo": "globalwits-mcp",
-      "date": "2026-12-10",
-      "text": "Implemented a popup guard that closes GlobalWits notices, added a Gmail SMTP mailer for report emails, and introduced a web app API for report schedules.",
-      "by": "model",
-      "sourceHash": "4d0df5f7a256e5fb"
     }
   ]
 }
