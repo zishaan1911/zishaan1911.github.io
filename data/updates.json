@@ -50,9 +50,9 @@
       "kind": "activity",
       "repo": "RustDB",
       "date": "2026-12-12",
-      "text": "Added backup, CLI, and client crates to the workspace, introduced a web console layout with schema sidebar, and expanded documentation on architecture and security.",
+      "text": "Added OpenAPI spec, Helm chart, Dockerfiles, and a web console with schema sidebar, editor, results, history, and API client, plus backup restore and checksum verification.",
       "by": "model",
-      "sourceHash": "6b4922369ed25200"
+      "sourceHash": "e4ce19b187246c43"
     },
     {
       "key": "new:tendon-hand-sim",
