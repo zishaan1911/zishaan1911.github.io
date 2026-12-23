@@ -50,9 +50,9 @@
       "kind": "activity",
       "repo": "RustDB",
       "date": "2026-12-12",
-      "text": "Added OpenAPI spec, Helm chart, Dockerfiles, and a web console with schema sidebar, editor, results, history, and API client, plus backup restore and checksum verification.",
+      "text": "Added Helm chart, updated documentation, and introduced OpenAPI spec for the Rust MVCC database.",
       "by": "model",
-      "sourceHash": "e4ce19b187246c43"
+      "sourceHash": "718d8669c3098405"
     },
     {
       "key": "new:tendon-hand-sim",
