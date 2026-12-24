@@ -50,9 +50,9 @@
       "kind": "activity",
       "repo": "RustDB",
       "date": "2026-12-12",
-      "text": "Added Helm chart, updated documentation, and introduced OpenAPI spec for the Rust MVCC database.",
+      "text": "Added OpenAPI spec, ADRs for volcano model, MVCC and WAL, and expanded documentation on query engine, optimizer, ML engine and networking.",
       "by": "model",
-      "sourceHash": "718d8669c3098405"
+      "sourceHash": "87152662a112ca13"
     },
     {
       "key": "new:tendon-hand-sim",
