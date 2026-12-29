@@ -32,9 +32,9 @@
       "kind": "activity",
       "repo": "globalwits-mcp",
       "date": "2026-12-17",
-      "text": "Implemented captcha solving, kept extensions, added email checks, overhauled MCP with Studio UI, caching, AI advisor.",
+      "text": "Added captcha solving, kept extensions, and ensured reports are only sent after email verification.",
       "by": "model",
-      "sourceHash": "2f312087c87fffb2"
+      "sourceHash": "68d9fd3e3f1f5fc5"
     },
     {
       "key": "activity:hybrid-sat-selector:2026-W50",
