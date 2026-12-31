@@ -2,6 +2,29 @@
   "user": "zishaan1911",
   "repos": [
     {
+      "name": "hybrid-sat-selector",
+      "url": "https://github.com/zishaan1911/hybrid-sat-selector",
+      "homepage": null,
+      "description": "Final-year project: per-instance SAT solver selection fusing SATzilla features with GNN embeddings of the literal-clause graph.",
+      "summary": "Per-instance SAT solver selection that fuses SATzilla features with GNN embeddings; my Final Year Project.",
+      "summarySource": "manual",
+      "group": null,
+      "language": "Python",
+      "stars": 1,
+      "topics": [
+        "algorithm-selection",
+        "graph-neural-networks",
+        "machine-learning",
+        "sat-solver"
+      ],
+      "archived": false,
+      "pushedAt": "2026-12-31T13:18:09Z",
+      "createdAt": "2026-09-09T07:38:04Z",
+      "contextHash": null,
+      "genStatus": "ok",
+      "genAttempts": 0
+    },
+    {
       "name": "daily-post-bot",
       "url": "https://github.com/zishaan1911/daily-post-bot",
       "homepage": null,
@@ -52,29 +75,6 @@
       "pushedAt": "2026-12-17T20:09:22Z",
       "createdAt": "2026-12-10T01:27:33Z",
       "contextHash": "a5c26190095b5733",
-      "genStatus": "ok",
-      "genAttempts": 0
-    },
-    {
-      "name": "hybrid-sat-selector",
-      "url": "https://github.com/zishaan1911/hybrid-sat-selector",
-      "homepage": null,
-      "description": "Final-year project: per-instance SAT solver selection fusing SATzilla features with GNN embeddings of the literal-clause graph.",
-      "summary": "Per-instance SAT solver selection that fuses SATzilla features with GNN embeddings; my Final Year Project.",
-      "summarySource": "manual",
-      "group": null,
-      "language": "Python",
-      "stars": 1,
-      "topics": [
-        "algorithm-selection",
-        "graph-neural-networks",
-        "machine-learning",
-        "sat-solver"
-      ],
-      "archived": false,
-      "pushedAt": "2026-12-14T23:57:01Z",
-      "createdAt": "2026-09-09T07:38:04Z",
-      "contextHash": null,
       "genStatus": "ok",
       "genAttempts": 0
     },
