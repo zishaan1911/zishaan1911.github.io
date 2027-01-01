@@ -4,10 +4,10 @@
       "key": "activity:daily-post-bot:2026-W53",
       "kind": "activity",
       "repo": "daily-post-bot",
-      "date": "2026-12-31",
-      "text": "Generated and posted daily LinkedIn and X updates from GitHub activity and Hacker News stories.",
+      "date": "2027-01-01",
+      "text": "Generated and posted daily LinkedIn and X updates from Hacker News stories using the Groq model.",
       "by": "model",
-      "sourceHash": "0ec008e8e1a9cb14"
+      "sourceHash": "8e7891b9177680a4"
     },
     {
       "key": "activity:daily-post-bot:2026-W52",
